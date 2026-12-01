@@ -1,0 +1,4 @@
+engine,model,fraction,train_rows,train_fires,valid_rows,fit_seconds,score_seconds,total_seconds,pr_auc,roc_auc,threshold,recall,precision,f1,accuracy
+spark,random_forest,0.25,808707,1685,951700,33.5,5.2,38.7,0.023,0.874,0.5,0.737,0.014,0.027,0.8264
+spark,random_forest,0.5,1616029,3479,951700,48.1,4.3,52.4,0.024,0.878,0.5,0.779,0.013,0.025,0.8038
+spark,random_forest,1.0,3232767,6917,951700,57.9,4.2,62.1,0.024,0.88,0.5,0.817,0.012,0.024,0.7822

@@ -1,0 +1,13 @@
+task,model,pr_auc,roc_auc,threshold,recall,precision,f1,accuracy,train_fires,valid_fires
+any_fire,always_no_fire (baseline),0.003,0.5,-,0.0,0.0,0.0,0.9967,6917,3129
+any_fire,logistic_regression,0.022,0.869,0.5,0.795,0.012,0.023,0.7781,6917,3129
+any_fire,decision_tree,0.012,0.821,0.5,0.829,0.011,0.021,0.7507,6917,3129
+any_fire,random_forest,0.024,0.88,0.5,0.817,0.012,0.024,0.7822,6917,3129
+lightning,always_no_fire (baseline),0.002,0.5,-,0.0,0.0,0.0,0.9976,4119,2302
+lightning,logistic_regression,0.019,0.876,0.5,0.811,0.009,0.017,0.778,4119,2302
+lightning,decision_tree,0.009,0.828,0.5,0.838,0.008,0.016,0.7553,4119,2302
+lightning,random_forest,0.021,0.895,0.5,0.816,0.01,0.02,0.8057,4119,2302
+human,always_no_fire (baseline),0.001,0.5,-,0.0,0.0,0.0,0.9992,2668,798
+human,logistic_regression,0.009,0.905,0.5,0.86,0.004,0.007,0.8063,2668,798
+human,decision_tree,0.005,0.867,0.3,0.907,0.004,0.008,0.7989,2668,798
+human,random_forest,0.012,0.925,0.5,0.863,0.005,0.009,0.8483,2668,798

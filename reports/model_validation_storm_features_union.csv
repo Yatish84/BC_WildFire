@@ -1,0 +1,5 @@
+model,pr_auc,roc_auc,threshold,recall,precision,f1,accuracy
+always_no_fire (baseline),0.003,0.5,per-cause,0.0,0.0,0.0,0.9967
+logistic_regression,"n/a (two models, one ranking does not exist)",n/a,per-cause,0.851,0.01,0.02,0.7206
+decision_tree,"n/a (two models, one ranking does not exist)",n/a,per-cause,0.89,0.009,0.018,0.686
+random_forest,"n/a (two models, one ranking does not exist)",n/a,per-cause,0.854,0.011,0.022,0.7538

@@ -1,0 +1,8 @@
+fire_centre,total_alarms_2024,avg_alarms_per_day,days_with_at_least_one_alarm,fires_in_centre_2024,fires_caught,precision_in_centre
+Prince George,37287,174.2,208,345,287,0.008
+Kamloops,20240,94.6,213,304,299,0.015
+Cariboo,17343,81.0,207,177,174,0.01
+Southeast,14971,70.0,214,243,238,0.016
+Coastal,14515,67.8,208,122,104,0.007
+Northwest,7051,32.9,177,66,44,0.006
+Outside BC (Alberta/Yukon fringe + coast),2588,12.1,207,4,4,0.002

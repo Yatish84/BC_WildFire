@@ -1,0 +1,2 @@
+model,recall,precision,f1,accuracy,lightning_threshold,human_threshold,valid_rows,valid_fires
+xgboost_union,0.693,0.017,0.034,0.8709,0.5,0.5,951700,3129

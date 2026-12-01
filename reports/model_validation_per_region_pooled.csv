@@ -1,0 +1,5 @@
+model,pr_auc,roc_auc,threshold,recall,precision,f1,accuracy
+always_no_fire (baseline),0.003,0.5,per-region,0.0,0.0,0.0,0.9967
+logistic_regression,0.01,0.786,per-region,0.76,0.008,0.015,0.6796
+decision_tree,0.014,0.78,per-region,0.818,0.008,0.016,0.674
+random_forest,0.015,0.844,per-region,0.712,0.011,0.022,0.7908

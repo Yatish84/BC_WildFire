@@ -1,0 +1,17 @@
+region,model,pr_auc,roc_auc,threshold,recall,precision,f1,accuracy,train_fires,valid_fires
+North-Coastal,always_no_fire (baseline),0.001,0.5,-,0.0,0.0,0.0,0.9988,272,208
+North-Coastal,logistic_regression,0.007,0.822,0.5,0.769,0.003,0.007,0.729,272,208
+North-Coastal,decision_tree,0.007,0.742,0.5,0.779,0.003,0.005,0.6645,272,208
+North-Coastal,random_forest,0.009,0.8,0.5,0.49,0.005,0.01,0.8866,272,208
+North-Interior,always_no_fire (baseline),0.001,0.5,-,0.0,0.0,0.0,0.9987,714,411
+North-Interior,logistic_regression,0.004,0.805,0.5,0.83,0.003,0.006,0.6546,714,411
+North-Interior,decision_tree,0.006,0.837,0.5,0.861,0.004,0.007,0.704,714,411
+North-Interior,random_forest,0.005,0.855,0.5,0.703,0.004,0.009,0.7981,714,411
+South-Coastal,always_no_fire (baseline),0.003,0.5,-,0.0,0.0,0.0,0.9965,502,365
+South-Coastal,logistic_regression,0.012,0.806,0.5,0.874,0.008,0.015,0.5998,502,365
+South-Coastal,decision_tree,0.01,0.704,0.5,0.71,0.009,0.017,0.7229,502,365
+South-Coastal,random_forest,0.013,0.816,0.5,0.586,0.011,0.022,0.8222,502,365
+South-Interior,always_no_fire (baseline),0.006,0.5,-,0.0,0.0,0.0,0.9937,5429,2145
+South-Interior,logistic_regression,0.022,0.786,0.5,0.727,0.015,0.03,0.7025,5429,2145
+South-Interior,decision_tree,0.019,0.701,0.5,0.833,0.014,0.028,0.6346,5429,2145
+South-Interior,random_forest,0.026,0.818,0.5,0.757,0.017,0.033,0.723,5429,2145
