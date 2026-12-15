@@ -3,7 +3,7 @@
 **Course project:** CSCI 6686/6886 Big Data Analytics, Fairleigh Dickinson University (Vancouver), Fall 2026
 **Instructor:** the course instructor
 **Team:** two members
-**Final submission:** 9 December 2026 · **Presentation:** 10 December 2026
+**Final submission:** 15 December 2026 · **Presentation:** date to confirm
 
 ## The question
 
@@ -56,7 +56,7 @@ Do **not** use the Zenodo "Global Fire Weather Indices" dataset as the gridded F
 
 - **Python**, the language for everything
 - **Apache Spark via PySpark (MLlib)**, cleaning, joining, aggregating, and modelling at scale. Models: logistic regression, decision tree, random forest, vs an always-predict-"no fire" baseline
-- **XGBoost (plain Python, not Spark MLlib)**, gradient boosting, tested on validation only so far; the 2024 test script is ready but not yet run
+- **XGBoost (plain Python, not Spark MLlib)**, gradient boosting, tested on validation and once on 2024: union recall 0.778, precision 0.014, reported beside the random forest headline
 - **Pandas**, only as the single-machine comparison in the Spark vs Pandas scaling experiment (25% / 50% / 100% of the data)
 - **xarray + netCDF4**, opening NetCDF files and flattening them to rows (PySpark cannot read NetCDF directly)
 - **Parquet**, the storage format for the flattened data and the joined square-day panel
@@ -123,7 +123,7 @@ pip install -r requirements.txt
 | 13–18 Nov | **2, Cleaning + panel** | Grid assignment, FWI cleaning, lag features, square-day panel with 1-day-ahead labels, saved as Parquet. | ![Done](https://img.shields.io/badge/status-done-brightgreen) |
 | 13–16 Nov | **3, Modelling** | Baseline + logistic regression + decision tree + random forest in PySpark MLlib, time-ordered splits (train ≤2021, validate 2022–23, test 2024). Cause split, human features, storm features, XGBoost on validation. | ![Done](https://img.shields.io/badge/status-done-brightgreen) |
 | 16–21 Nov | **4, Evaluation + scaling** | Final test evaluation, false negatives by region and month, calibration, risk map, Spark vs Pandas at 25/50/100%. | ![Done](https://img.shields.io/badge/status-done-brightgreen) |
-| 1–9 Dec | **5, Report + demo** | Deliverable 2: 5–6 page report, repo, viva/demo. | ![In progress](https://img.shields.io/badge/status-in%20progress-yellow) |
+| 1–15 Dec | **5, Report + demo** | Deliverable 2: report, repo, viva/demo. | ![In progress](https://img.shields.io/badge/status-in%20progress-yellow) |
 
 ## Evaluation
 
@@ -139,7 +139,7 @@ Time-ordered splits only, never shuffle randomly, and never use weather after th
 
 **Step 4 complete (21 Nov 2026)**, scaling experiment (Pandas ~2× faster than Spark at 3.2M rows on one machine; more data buys recall in both engines), risk map for 2024-07-21 (87 fires that day, 86 caught, 1 missed), and the Phase 1 analysis: the misses are a spring problem (May/June ~25% missed, July/August ~5%), North-Coastal is the weak spot (25 of 40 missed, small numbers), and the scores are rankings, not probabilities.
 
-**Step 5 in progress (Dec 2026)**, Deliverable 2: the 5–6 page report, the repo, and the viva/demo. Still open: the XGBoost test on 2024 (script ready, not yet run, if run, both 2024 numbers must be reported side by side), and the D1 proposal literature review. The ECCC enquiry for real lightning-strike data (sent 16 Nov) got no reply by 1 Dec, so that filter is dropped and the report says so.
+**Step 5, Deliverable 2 (Dec 2026)**, report written, repo updated, viva/demo date to confirm. The XGBoost test on 2024 was run on 12 Dec: union recall 0.778 (981 of 1,261 caught, 280 missed), precision 0.014, F1 0.028, 68,958 alarms. It ranks slightly better than the random forest (any-fire PR-AUC 0.033 vs 0.029) but misses 169 more fires, so the union random forest remains the headline and both 2024 results are reported side by side. The ECCC enquiry for real lightning-strike data (sent 16 Nov) got no reply by 1 Dec, so that filter is dropped and the report says so.
 
 ## Licence
 

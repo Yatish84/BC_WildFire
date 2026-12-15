@@ -1,0 +1,5 @@
+task,model,pr_auc,roc_auc,threshold,recall,precision,f1,accuracy,train_rows,train_fires,test_rows,test_fires
+any_fire,xgboost,0.033,0.914,0.5,0.779,0.014,0.028,0.8622,4184467,10046,488356,1261
+lightning,xgboost,0.036,0.93,0.5,0.764,0.015,0.03,0.9102,4184467,6421,488356,881
+human,xgboost,0.01,0.918,0.5,0.658,0.007,0.013,0.9235,4184467,3466,488356,371
+any_fire,baseline_always_no_fire,0.003,0.5,-,0.0,0.0,0.0,0.9974,4184467,10046,488356,1261

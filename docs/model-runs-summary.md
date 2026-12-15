@@ -123,10 +123,20 @@ Fire weather alone ranks square-days but cannot predict starts, because ignition
 
 ## Still open (2026-12-01)
 
-- **GitHub push**, the repo only has work through ~13 Nov. Everything since (human/storm features, the 2024 test, XGBoost, the scaling experiment, the risk map, the Phase 1 analysis) is only on the local machine and in this workspace. The push is required for D2 marks.
-- **XGBoost on 2024?**, script ready (`train_models_gb_test2024.py`, compiles cleanly, mirrors the 2024 random-forest test exactly, fixed 0.5 thresholds, guardrail against overwriting). Not yet copied to the local machine, not yet run. If tested, report both numbers with the note it was built after seeing the first test.
 - **Two-stage filter (team idea, 2026-11-15)**, first model raises alarms, second stage filters false alarms. Only helps with NEW information the first model lacked (e.g. real strike data); same features would just repeat the same confusion. Next experiment: build and judge on validation first.
 - **Lightning data**, the ECCC archive enquiry (sent 2026-11-16) got no reply by 1 Dec, so the real-strike filter is dropped and the report says so. ERA5 storm proxies are already in the model.
 - **Hybrid best-per-region**, open idea from Run 4, not built.
 - **D1 proposal gaps**, literature review and references still "TO WRITE" (Section 4).
 - **Step 5 (report + demo)**, D2 report (5–6 pages) + GitHub repo + viva/demo, due 9 Dec (safe date; the D2 brief says 10 Dec at 9pm, confirm with the course instructor). Nothing blocks the report now: Phase 1 is closed.
+
+
+## XGBoost test on 2024 (run 12 Dec 2026)
+
+Same 26 features, same settings as Run 9 (300 trees, depth 6, learning rate 0.1), trained 2015 to 2023, tested once on 2024 at the fixed 0.5 threshold. Script: `src/models/train_models_gb_test2024.py`. Results: `reports/model_test2024_gb.csv` and `reports/model_test2024_gb_union.csv`.
+
+- Any-fire: PR-AUC 0.033, ROC-AUC 0.914, recall 0.779, precision 0.014, F1 0.028, 279 of 1,261 missed.
+- Lightning: PR-AUC 0.036, ROC-AUC 0.930, recall 0.764, precision 0.015, F1 0.030.
+- Human: PR-AUC 0.010, ROC-AUC 0.918, recall 0.658, precision 0.007, F1 0.013.
+- Union: recall 0.778, precision 0.014, F1 0.028, 981 caught, 280 missed, 68,958 alarms.
+
+Verdict: XGBoost ranks slightly better and raises about 45,000 fewer alarms than the union random forest, but misses 169 more fires (280 vs 111). The union random forest remains the headline system. Both 2024 results are reported side by side in the Deliverable 2 report.
